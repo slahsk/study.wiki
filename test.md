@@ -1,3 +1,3 @@
 test
 
-'String a;'
+`myFunction`
