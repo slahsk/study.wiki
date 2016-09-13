@@ -24,3 +24,9 @@ dist-upgrade 는 그와 관련되 패키지까지 다운받고 update
 raspberry update
 
     sudo rpi-update
+
+## OS 한글
+
+    sudo apt-get install ibus
+    sudo apt-get install ibus-hangul
+    sudo apt-get install ttf-unfonts-core
