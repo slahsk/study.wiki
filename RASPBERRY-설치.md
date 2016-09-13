@@ -1,3 +1,9 @@
-##  설치
+## Raspberry
 
-[[RASPBIAN img 다운로드|https://www.raspberrypi.org/downloads/]]
+[[https://www.raspberrypi.org/downloads/]]
+
+
+## Image Writer
+[[https://launchpad.net/win32-image-writer]]
+
+img 파일을 micro 에 raspberry 부팅파일 만들기
