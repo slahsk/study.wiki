@@ -1,10 +1,11 @@
 session 끊긴후 ajax 를 호출하면 상태값이 200 떨어지면서 정상처리 된다.
+
+이를 처리 하기 위해서 `LoginUrlAuthenticationEntryPoint` 에서 `commence` 메소드를 오버라딩 해한다.
+
 `AuthenticationException or AccessDeniedException`
 
-발생시 ExceptionTranslationFilter 에서 호출 하는듯 하다.
+발생시 ExceptionTranslationFilter 에서 처리 하는듯 하다.
 
-
-`LoginUrlAuthenticationEntryPoint` 에서 `commence` 메소드를 오버라딩 한다.
 `AccessDeniedException` 발생시 url 검사를 하여 `ajax` 포함 하고 있으면 `response header` 상태값을 `403` 으로 변화시킨다
 
 
