@@ -6,4 +6,4 @@
 * node.js
 * react
 * security
- - [[ajax 시 AccessDeniedException 발생시 200 -> 403 |https://github.com/slahsk/study/wiki/spring-security-LoginUrlAuthenticationEntryPoint]]
+ - [[ajax 발생시 200 -> 403 |https://github.com/slahsk/study/wiki/spring-security-LoginUrlAuthenticationEntryPoint]]
