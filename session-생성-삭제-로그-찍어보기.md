@@ -14,7 +14,7 @@ public interface HttpSessionListener extends EventListener {
 }
 ```
 
-'web.xml' listener 에 등록하여 사용
+`web.xml` listener 에 등록하여 사용
 ```
 <listener>
  <listener-class>org.springframework.web.context.ContextLoaderListener</listener-class>
