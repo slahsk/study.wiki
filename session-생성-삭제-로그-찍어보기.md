@@ -18,5 +18,6 @@ public interface HttpSessionListener extends EventListener {
 ```
 <listener>
  <listener-class>org.springframework.web.context.ContextLoaderListener</listener-class>
+ <listener-class>경로 추가</listener-class>
 </listener>
 ```
