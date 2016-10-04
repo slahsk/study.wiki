@@ -1,4 +1,4 @@
-`HttpSessionListener` 구현하여 session 생성정보를 볼수 있다.
+`HttpSessionListener` 구현하여 session 생성정보 및 삭제 를 볼수 있다.
 
 ```
 package javax.servlet.http;
@@ -14,7 +14,7 @@ public interface HttpSessionListener extends EventListener {
 }
 ```
 
-`web.xml` listener 에 등록하여 사용
+`web.xml` `listener` 에 등록하여 사용
 ```
 <listener>
  <listener-class>org.springframework.web.context.ContextLoaderListener</listener-class>
