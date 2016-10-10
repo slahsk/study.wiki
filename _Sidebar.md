@@ -9,3 +9,4 @@
  - [[ajax 발생시 200 -> 403 |https://github.com/slahsk/study/wiki/spring-security-LoginUrlAuthenticationEntryPoint]]
  - [[session 정보 로그 |https://github.com/slahsk/study/wiki/session-%EC%83%9D%EC%84%B1-%EC%82%AD%EC%A0%9C-%EB%A1%9C%EA%B7%B8-%EC%B0%8D%EC%96%B4%EB%B3%B4%EA%B8%B0]]
 * jqGrid
+ - [[only-checkbox |https://github.com/slahsk/study/wiki/jqgrid-only-checkbox]]
