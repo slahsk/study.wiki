@@ -24,4 +24,8 @@ git config user.email "slahsk12@gmail.com"
 ```
 git config --system core.longpaths true
 ```
-
+ 
+push 시 주소가 다르다고  remoete error 발생시 정상적인 url 주소로 변경해줘야한다.
+```
+git remote set-url origin 주소
+```
