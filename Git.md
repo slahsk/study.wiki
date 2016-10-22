@@ -6,8 +6,11 @@ git clone 사용자명@호스트:/경로
 git commit -m "커밋내용"
 ```
 
+pussh 할때 u옵션 주면 웹에서 로그인창이 나온다.
+
 ```
 git push origin master
+git push u origin master
 ```
 
 
