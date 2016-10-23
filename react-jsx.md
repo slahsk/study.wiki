@@ -28,3 +28,29 @@
   </div>
  )
 ```
+
+## 조건절
+`if` 문을 사용할 없지만 `삼항식`은 사용이 가능하다.
+
+```
+ render(){
+   return(
+     <div className={condition ? "salutation" : ""}>
+     </div>
+   )
+ }
+```
+
+조건절을 `JSX` 바깥쪽으로 옮기면 `if`사용 가능하다.
+```
+ render(){
+  let className;
+  if(condition){
+    className = "salutaion";
+   }
+  return(
+   <div className={className}>Hello world</div>
+  )
+ }
+```
+
