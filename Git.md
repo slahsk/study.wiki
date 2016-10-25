@@ -32,3 +32,14 @@ push 시 주소가 다르다고  remoete error 발생시 정상적인 url 주소
 ```
 git remote set-url origin 주소
 ```
+
+local 브런치 삭제
+
+```
+git branch -d 브런치이름
+```
+
+remote 브런치 삭제 하기
+```
+git push origin --delete 브런치이름
+```
