@@ -36,3 +36,28 @@ public class Application {
 ```
 
 이러한 식으로 따로 등록을 해줘야 한다.
+
+##  @SpringBootApplication
+
+`@SpringBootApplication` 를이용한다면 위에서 이용했던
+
+```
+@Configuration
+@EnableAutoConfiguration
+@ComponentScan
+
+```
+
+3개를 기본적으로 포함하고 있다.
+
+
+```
+@SpringBootApplication // same as @Configuration @EnableAutoConfiguration @ComponentScan
+public class Application {
+
+    public static void main(String[] args) {
+        SpringApplication.run(Application.class, args);
+    }
+
+}
+```
