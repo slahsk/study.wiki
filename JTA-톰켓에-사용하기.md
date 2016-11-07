@@ -76,3 +76,5 @@
 </bean>
 
 ```
+
+[[영문사이트|https://www.atomikos.com/Documentation/SpringIntegration#Configuring_Atomikos_as_the_Spring_JTA_Transaction_Manager]]
