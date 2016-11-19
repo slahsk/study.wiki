@@ -1,9 +1,5 @@
 # 라우팅
 
-## URL
- - URL은 웹이 네이티브 앱에 비해 갖는 중요한 장점이다.
- - 애플리케이션의 현재 상태를 나타낸다고 할 수 있다.
- - 복사해서 나중에 이용하거나 다른 사용자에게 전달할 수 있다.
 
 ## 기본적인 라우팅
 
@@ -167,9 +163,31 @@ let child = this.props.children && React.cloneElement(this.props.children, {
 
 ```
 
+https://github.com/ReactTraining/react-router/blob/master/docs/API.md
 
 
-### react-router 2.0
+
+
+## 프로그래밍 방식으로 라우트 변경
+`Link` 컴포넌트는 최종 사용자가 라우트와 상호작용하는 훌륭한 방법이지만 종종 컴포넌트 안에서
+프로그래밍 방식으로 라우트를 처리해야 할는 경우가 있다. 즉, 특정한 상황에서 자동으로 이전으로 돌아가거나 사용자는 다른 라우트로 리디렉션해야 할 수 있다.
+
+이러한 목적으로 리액트 라우터는 마운팅하는 모든 컴포넌트에 자동으로 자체 `history` 객체를 주입한다
+
+`history` 객체는 부라우저의 히스토리 스택을 관리하는 역활을 한다.
+
+
+메서드 | 설명
+------------ | -------------
+pushState | 새로운 URL로 이동하는 기본 히스토리 탐색 메서드이며 옵션 매개변수 객체를 지정할 수 있다. <br/> history.pushState(null, '/users/123') <br/> history.pushState({showGrades:true},'/users/123')
+replaceState | pushState와 동일한 구문을 사용하며 현재 URL을 새로운 URL로 대체한다<br/> 히스토리의 길이에 영향을 주지 않고 URL을 대체한다는 점에서 리디렉션과 비슷하다.
+goBack | 탐색 히스토리에서 한 항목 뒤로 이동한다.
+goForward | 탐색 히스토리에서 한 항목 앞으로 이동한다.
+Go | n 또는 -n만큼 앞으로 또는 뒤로 이동한다.
+createHref  |  라우터의 구성을 이용해 URL을 만든다.
+
+
+## react-router 2.0
 ```
 // v1.x
 <Router/>
@@ -202,3 +220,5 @@ router.push({ pathname, query, state }) // new "location descriptor"
 router.replace(path)
 router.replace({ pathname, query, state }) // new "location descriptor"
 ```
+
+https://github.com/ReactTraining/react-router/blob/master/upgrade-guides/v2.0.0.md
