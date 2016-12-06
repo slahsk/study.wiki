@@ -7,7 +7,7 @@ spring 파일에서 `@Configuration` 은 설정파일이라는것을 알려준�
 또한 `@Configuration` 설정한 자바파일도 `bean` 등록 된다.
 
 
-```
+```java
 @Configuration
 @EnableAutoConfiguration
 @ComponentScan
@@ -41,7 +41,7 @@ public class Application {
 
 `@SpringBootApplication` 를이용한다면 위에서 이용했던
 
-```
+```java
 @Configuration
 @EnableAutoConfiguration
 @ComponentScan
@@ -51,7 +51,7 @@ public class Application {
 3개를 기본적으로 포함하고 있다.
 
 
-```
+```java
 @SpringBootApplication // same as @Configuration @EnableAutoConfiguration @ComponentScan
 public class Application {
 
