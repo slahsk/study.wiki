@@ -4,6 +4,7 @@
  - [[템플릿콜백패턴|https://github.com/slahsk/study/wiki/%ED%85%9C%ED%94%8C%EB%A6%BF-%EC%BD%9C%EB%B0%B1]]
  - [[boot 기본(1) | https://github.com/slahsk/study/wiki/boot-@AutoConfiguration]]
  - [[JTA 톰켓에 사용하기 | https://github.com/slahsk/study/wiki/JTA-%ED%86%B0%EC%BC%93%EC%97%90-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0]]
+* JPA
 * Docker
  - [[RaspBerry에 설치|https://github.com/slahsk/study/wiki/DOCKER-%EC%84%A4%EC%B9%98]]
 * node.js
