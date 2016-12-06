@@ -16,7 +16,7 @@
 
 ## Atomikos
 ### JTA 트랜잭션 매니저와 사용자 트랜잭션 등록
-  ```
+  ```xml
 <ban id="atomikosTransactionManager"
      class="com.atomikos.icatch.jta.UserTransactionManager"
      init-method="init"
@@ -35,7 +35,7 @@
   ```
 
 ### JtaTransactionManager등록
-```
+```xml
 <bean id="transactionManager" class="org.springframework.transaction.jta.JtaTransactionManager">
   <property name="transactionManager" ref="atomikosTransactionManager" />
   <property name="userTransaction" ref="atomikosUserTransaction" />
@@ -49,7 +49,7 @@
 
 `Atomikos`는 `XA` 지원 드라이버를 사용할 수도 있고, `XA`를 지원하지 않는 드라이버를 `Atomikos`의 도움을 통해 `XA` 드라이버처럼 사용하게 만들 수도 있다.
 
-```
+```xml
 <bean id="dataSource1" class="com.atomikos.jdbc.AtomikosDataSourceBean"
       init-method="init" destroy-method="close">
   <property name="uniqueResourceName" value="MySQLXA1" /> //다른 DataSource 중복되는 않는 고유한 이름
