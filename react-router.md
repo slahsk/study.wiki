@@ -3,7 +3,7 @@
 
 ## 기본적인 라우팅
 
-```
+```javascript
 import React, { Component } from 'react';
 import { render } from 'react-dom';
 
@@ -71,7 +71,7 @@ render(<App />, document.getElementById('root'));
  - 컴포넌트를 중첩 단계에 관계없이 라우트와 연결하는 방법으로 UI를 URL과 동기화 한다.
  - URL을 변경하면 자동으로 언마운트 및 마운트 된다.
 
- ```
+ ```javascript
  import React, { Component } from 'react';
  import { render } from 'react-dom';
  import { Router, Route, Link, browserHistory , IndexRoute} from 'react-router';
@@ -134,7 +134,7 @@ render(<App />, document.getElementById('root'));
  - `RepoDetails` 에서 `componentWillReceiveProps` 라는 추가 수명주기 메서드에서도 데이터를 가져와야 한다.
 마운팅된 후에도 사용자가 다른 리포지토리를 클릭하면 새로운 매개변수를 받을 수 있으며며 이경우 `componentDidMount` 가 호출되지 않고 `componentWillReceiveProps`가 호출되기 때문이다.
 
-```
+```javascript
 componentDidMount(){
 
 
@@ -156,7 +156,7 @@ componentWillReceiveProps(nextProps){
 
 동적으로 컴포넌트로 전달하기 위해서는 `{this.props.children}` 그대로 렌더링하는 대신 이를 복제하고 추가 속서을 주입할 수 있다.
 
-```
+```javascript
 let child = this.props.children && React.cloneElement(this.props.children, {
   repositories : this.state.repositories
 });
