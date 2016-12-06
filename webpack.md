@@ -14,7 +14,7 @@ webpack 실행시키면
 실행후 생성되는 파일 위치및 파일이름을 설정한다.
 
 ### webpack.config.js
-```
+```javascript
 module.exports = {
   entry : __dirname + "/app/main.js",
   output : {
@@ -27,7 +27,7 @@ module.exports = {
 ```
 
 ### main.js
-```
+```javascript
 var greeter = require("./Greeter.js");
 
 document.getElementById('root').appendChild(greeter());
@@ -35,7 +35,7 @@ document.getElementById('root').appendChild(greeter());
 ```
 
 ### Greeter.js
-```
+```javascript
 module.exports = function(){
   var greet = document.createElement('div');
 
@@ -48,7 +48,7 @@ module.exports = function(){
 
 파일 생성후 `package.json` 에서 npm 옵션으로 이것을 실행 시킬것다.
 
-```
+```javascript
   "scripts": {
     "start": "node_modules/.bin/webpack"
   },
@@ -65,7 +65,7 @@ module.exports = function(){
 
 `--progress` 옵션은 빌드단계에서 터미널에서 진행줄 표시해준다고 한다.
 
-```
+```javascript
   "scripts": {
     "start": "node_modules/.bin/webpack-dev-server --progress"
   },
@@ -73,7 +73,7 @@ module.exports = function(){
 
 `webpack.config.js` 에 이와같이 옵션을 추가한다.
 
-```
+```javascript
   devServer : {
     contentBase : "./public",
     colors : true, //터미널 색상
