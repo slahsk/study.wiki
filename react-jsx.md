@@ -12,7 +12,7 @@
 리턴 되는 값은 단일 노드 이어야 한다.
 
 ### 사용불가
-```
+```javascript
  return(
    <h1>Hello world</h1>
    <h1>Hello world</h1>
@@ -20,7 +20,7 @@
 ```
 
 ### 사용가능
-```
+```javascript
  return(
   <div>
    <h1>Hello world</h1>
@@ -32,7 +32,7 @@
 ## 조건절
 `if` 문을 사용할 없지만 `삼항식`은 사용이 가능하다.
 
-```
+```javascript
  render(){
    return(
      <div className={condition ? "salutation" : ""}>
@@ -42,7 +42,7 @@
 ```
 
 조건절을 `JSX` 바깥쪽으로 옮기면 `if`사용 가능하다.
-```
+```javascript
  render(){
   let className;
   if(condition){
