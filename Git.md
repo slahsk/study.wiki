@@ -43,3 +43,26 @@ remote 브런치 삭제 하기
 ```
 git push origin --delete 브런치이름
 ```
+
+tag 추가하기
+```
+git tag 3장
+```
+
+tag remote 추가
+```
+git push origin 3장
+
+all
+git push --tags
+```
+
+tag 삭제
+```
+git tag -d 3장
+```
+
+tag remote 삭제
+```
+ git push origin :refs/tags/3장
+```
