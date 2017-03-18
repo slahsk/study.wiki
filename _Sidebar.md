@@ -6,6 +6,8 @@
  - [[JTA 톰켓에 사용하기 | https://github.com/slahsk/study/wiki/JTA-%ED%86%B0%EC%BC%93%EC%97%90-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0]]
 * JPA
   - [[JpaEntiyManager|https://github.com/slahsk/study/wiki/JPA-EntiyManager]]
+  - [[영속성 컨텍스트|https://github.com/slahsk/study/wiki/JPA-%EC%98%81%EC%86%8D%EC%84%B1-%EC%BB%A8%ED%85%8D%EC%8A%A4%ED%8A%B8]]
+
 
 * Docker
   - [[RaspBerry에 설치|https://github.com/slahsk/study/wiki/DOCKER-%EC%84%A4%EC%B9%98]]
