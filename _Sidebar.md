@@ -9,6 +9,8 @@
   - [[영속성 컨텍스트|https://github.com/slahsk/study/wiki/JPA-%EC%98%81%EC%86%8D%EC%84%B1-%EC%BB%A8%ED%85%8D%EC%8A%A4%ED%8A%B8]]
   - [[플러시(flush)|https://github.com/slahsk/study/wiki/%ED%94%8C%EB%9F%AC%EC%8B%9C(flush)]]
   - [[준영속|https://github.com/slahsk/study/wiki/%EC%A4%80%EC%98%81%EC%86%8D]]
+  - [[엔티티 맵핑(1)|https://github.com/slahsk/study/wiki/%EC%97%94%ED%8B%B0%ED%8B%B0-%EB%A7%B5%ED%95%91(1)]]
+
 
 * Docker
   - [[RaspBerry에 설치|https://github.com/slahsk/study/wiki/DOCKER-%EC%84%A4%EC%B9%98]]
