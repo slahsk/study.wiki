@@ -10,7 +10,7 @@
   - [[플러시(flush)|https://github.com/slahsk/study/wiki/%ED%94%8C%EB%9F%AC%EC%8B%9C(flush)]]
   - [[준영속|https://github.com/slahsk/study/wiki/%EC%A4%80%EC%98%81%EC%86%8D]]
   - [[엔티티 맵핑(1)|https://github.com/slahsk/study/wiki/%EC%97%94%ED%8B%B0%ED%8B%B0-%EB%A7%B5%ED%95%91(1)]]
-
+  - [[엔티티 맵핑(2)|https://github.com/slahsk/study/wiki/%EC%97%94%ED%8B%B0%ED%8B%B0-%EB%A7%B5%ED%95%91(2)]]
 
 * Docker
   - [[RaspBerry에 설치|https://github.com/slahsk/study/wiki/DOCKER-%EC%84%A4%EC%B9%98]]
